@@ -1,0 +1,51 @@
+{
+  "$schema": "https://pycentric.net/schemas/docs-manifest-v1.json",
+  "schemaVersion": "1.0",
+  "project": {
+    "id": "budget-app",
+    "name": "Budget App",
+    "version": "1.0.0",
+    "layer": "L3",
+    "engagementTier": "internal",
+    "licensePosture": "osi-strong-copyleft",
+    "license": "AGPL-3.0-only",
+    "sensitivity": "public",
+    "description": "License: GNU Affero General Public License v3.0 (AGPL-3.0)",
+    "repository": "https://github.com/py-centric/kintal"
+  },
+  "entrypoints": {
+    "overview": "README.md",
+    "documentation": "docs",
+    "architecture": "docs/architecture.md",
+    "architectureIr": ".pc_sitemap/arch-ir.json",
+    "architectureReceipt": ".pc_sitemap/arch.arch-receipt.json"
+  },
+  "sources": [
+    {
+      "id": "docs",
+      "kind": "markdown",
+      "path": "docs",
+      "glob": "**/*.md",
+      "sensitivity": "public"
+    },
+    {
+      "id": "architecture-ir",
+      "kind": "pc-sitemap-arch-ir",
+      "path": ".pc_sitemap/arch-ir.json",
+      "sensitivity": "public"
+    }
+  ],
+  "links": {
+    "docuverse": "http://127.0.0.1:3102",
+    "ossRadar": "http://127.0.0.1:3103",
+    "pcSitemap": "http://127.0.0.1:43475"
+  },
+  "sbom": {
+    "cyclonedx": "sbom.cdx.json",
+    "spdx": "sbom.spdx.json",
+    "markdown": "docs/SBOM.md",
+    "packageCount": 1281,
+    "cveScanStatus": "offline-scanned",
+    "scanners": "trivy+syft"
+  }
+}

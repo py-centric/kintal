@@ -1,0 +1,2387 @@
+{
+  "schema_version": "pc-sitemap.arch/v1",
+  "generated_at": "2026-12-26T10:46:29.794807321Z",
+  "provenance": {
+    "root": "/home/v/Projects/foss/L3_apps/budget_app",
+    "commit_sha": "f93d879656aa263709fe51097712f27010f48479",
+    "dirty": false
+  },
+  "nodes": [
+    {
+      "id": "screen:/domain/enterprise",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/enterprise",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/enterprise.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/enterprise",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/enterprise.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/enterprise.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/enterprise.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/enterprise.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/invariants.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/invariants.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/invariants.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/invariants.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/lean4-differential.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/lean4-differential.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/lean4-differential.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/lean4-differential.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/ledger",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/ledger",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/ledger.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/ledger",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/ledger.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/ledger.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/ledger.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/ledger.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/money",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/money",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/money.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/money",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 616,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/persona-features.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/persona-features.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/persona-features.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/persona-features.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 712,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/seed",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/seed",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/seed.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/seed",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 808,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/southafricamortgage",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/southAfricaMortgage",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/southAfricaMortgage.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/southAfricaMortgage",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 904,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/southafricamortgage.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/southAfricaMortgage.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/southAfricaMortgage.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/southAfricaMortgage.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1000,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/stokvel",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/stokvel",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/stokvel.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/stokvel",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1096,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/tax-engine",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/tax-engine",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/tax-engine.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/tax-engine",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1192,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/tax-engine.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/tax-engine.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/tax-engine.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/tax-engine.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1288,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/utilities",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/utilities",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/utilities.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/utilities",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1384,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/domain/vault-io",
+      "kind": "CLIENT_SCREEN",
+      "label": "/domain/vault-io",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "domain/vault-io.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/domain/vault-io",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1480,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/main",
+      "kind": "CLIENT_SCREEN",
+      "label": "/main",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "main.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/main",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1576,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ports/ai-port",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ports/ai-port",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ports/ai-port.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ports/ai-port",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1672,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/index.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1768,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/analyzer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/analyzer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/analyzer.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/analyzer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1864,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/annualizedfeereport",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/annualizedFeeReport",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/annualizedFeeReport.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/annualizedFeeReport",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1960,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/budgetthresholds",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/budgetThresholds",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/budgetThresholds.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/budgetThresholds",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2056,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/categorizer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/categorizer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/categorizer.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/categorizer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2152,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/csvexport",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/csvExport",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/csvExport.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/csvExport",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2248,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/mlcategorizer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/mlCategorizer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/mlCategorizer.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/mlCategorizer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2344,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/money",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/money",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/money.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/money",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2440,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/parsers",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/parsers",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/parsers.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/parsers",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2536,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/ports/ocrport",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/ports/ocrPort",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/ports/ocrPort.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/ports/ocrPort",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2632,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/sastatementanalyzer.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/saStatementAnalyzer.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/saStatementAnalyzer.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/saStatementAnalyzer.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2728,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/savingsgoal",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/savingsGoal",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/savingsGoal.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/savingsGoal",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2824,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/seeddata",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/seedData",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/seedData.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/seedData",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2920,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/spendingvelocity",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/spendingVelocity",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/spendingVelocity.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/spendingVelocity",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3016,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/transactiontags",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/transactionTags",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/transactionTags.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/transactionTags",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3112,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/sastatementanalyzer/types",
+      "kind": "CLIENT_SCREEN",
+      "label": "/saStatementAnalyzer/types",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "saStatementAnalyzer/types.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/saStatementAnalyzer/types",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3208,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/splash",
+      "kind": "CLIENT_SCREEN",
+      "label": "/splash",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "splash.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/splash",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3304,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/account-lifecycle",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/account-lifecycle",
+      "trust_zone": "AUTHENTICATED",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/account-lifecycle.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/account-lifecycle",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3400,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/bond-estimator-card",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/bond-estimator-card",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/bond-estimator-card.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/bond-estimator-card",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3496,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/calendar-view",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/calendar-view",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/calendar-view.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/calendar-view",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3592,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/dashboard",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/dashboard",
+      "trust_zone": "AUTHENTICATED",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/dashboard.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/dashboard",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3688,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/dialogs",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/dialogs",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/dialogs.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/dialogs",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3784,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/forecast-view",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/forecast-view",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/forecast-view.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/forecast-view",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3880,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/format",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/format",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/format.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/format",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3976,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/ledger-view",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/ledger-view",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/ledger-view.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/ledger-view",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4072,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/settings-view",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/settings-view",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/settings-view.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/settings-view",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4168,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/statement-analyzer-view",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/statement-analyzer-view",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/statement-analyzer-view.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/statement-analyzer-view",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4264,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/stokvel-view",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/stokvel-view",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/stokvel-view.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/stokvel-view",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4360,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/theme",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/theme",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/theme.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/theme",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4456,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/ui/utilities-view",
+      "kind": "CLIENT_SCREEN",
+      "label": "/ui/utilities-view",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "ui/utilities-view.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/ui/utilities-view",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4552,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/polyglotvaultadapters",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/polyglotVaultAdapters",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/polyglotVaultAdapters.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/polyglotVaultAdapters",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4648,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/polyglotvaultadapters.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/polyglotVaultAdapters.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/polyglotVaultAdapters.test.ts",
+          "line_start": 1,
+          "commit_sha": "f93d879656aa263709fe51097712f27010f48479"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/polyglotVaultAdapters.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4744,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/analyzer",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/annualizedfeereport",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/budgetthresholds",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/categorizer",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/csvexport",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/mlcategorizer",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/money",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/parsers",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/ports/ocrport",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/sastatementanalyzer.test",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/savingsgoal",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/seeddata",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/spendingvelocity",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/transactiontags",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    },
+    {
+      "from": "screen:/sastatementanalyzer",
+      "to": "screen:/sastatementanalyzer/types",
+      "kind": "NAVIGATES",
+      "provenance": "STATIC",
+      "evidence": []
+    }
+  ],
+  "findings": [
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/enterprise",
+      "message": "Orphan client screen 'screen:/domain/enterprise' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/enterprise.test",
+      "message": "Orphan client screen 'screen:/domain/enterprise.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/invariants.test",
+      "message": "Orphan client screen 'screen:/domain/invariants.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/lean4-differential.test",
+      "message": "Orphan client screen 'screen:/domain/lean4-differential.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/ledger",
+      "message": "Orphan client screen 'screen:/domain/ledger' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/ledger.test",
+      "message": "Orphan client screen 'screen:/domain/ledger.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/money",
+      "message": "Orphan client screen 'screen:/domain/money' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/persona-features.test",
+      "message": "Orphan client screen 'screen:/domain/persona-features.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/seed",
+      "message": "Orphan client screen 'screen:/domain/seed' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/southafricamortgage",
+      "message": "Orphan client screen 'screen:/domain/southafricamortgage' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/southafricamortgage.test",
+      "message": "Orphan client screen 'screen:/domain/southafricamortgage.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/stokvel",
+      "message": "Orphan client screen 'screen:/domain/stokvel' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/tax-engine",
+      "message": "Orphan client screen 'screen:/domain/tax-engine' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/tax-engine.test",
+      "message": "Orphan client screen 'screen:/domain/tax-engine.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/utilities",
+      "message": "Orphan client screen 'screen:/domain/utilities' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/domain/vault-io",
+      "message": "Orphan client screen 'screen:/domain/vault-io' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/main",
+      "message": "Orphan client screen 'screen:/main' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ports/ai-port",
+      "message": "Orphan client screen 'screen:/ports/ai-port' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/sastatementanalyzer",
+      "message": "Orphan client screen 'screen:/sastatementanalyzer' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/splash",
+      "message": "Orphan client screen 'screen:/splash' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/account-lifecycle",
+      "message": "Orphan client screen 'screen:/ui/account-lifecycle' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/bond-estimator-card",
+      "message": "Orphan client screen 'screen:/ui/bond-estimator-card' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/calendar-view",
+      "message": "Orphan client screen 'screen:/ui/calendar-view' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/dashboard",
+      "message": "Orphan client screen 'screen:/ui/dashboard' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/dialogs",
+      "message": "Orphan client screen 'screen:/ui/dialogs' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/forecast-view",
+      "message": "Orphan client screen 'screen:/ui/forecast-view' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/format",
+      "message": "Orphan client screen 'screen:/ui/format' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/ledger-view",
+      "message": "Orphan client screen 'screen:/ui/ledger-view' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/settings-view",
+      "message": "Orphan client screen 'screen:/ui/settings-view' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/statement-analyzer-view",
+      "message": "Orphan client screen 'screen:/ui/statement-analyzer-view' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/stokvel-view",
+      "message": "Orphan client screen 'screen:/ui/stokvel-view' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/theme",
+      "message": "Orphan client screen 'screen:/ui/theme' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/ui/utilities-view",
+      "message": "Orphan client screen 'screen:/ui/utilities-view' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/polyglotvaultadapters",
+      "message": "Orphan client screen 'screen:/utils/polyglotvaultadapters' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/polyglotvaultadapters.test",
+      "message": "Orphan client screen 'screen:/utils/polyglotvaultadapters.test' has no inbound navigation or outbound API calls (GL-06)."
+    }
+  ],
+  "view_layouts": {
+    "dataflow": {
+      "screen:/domain/enterprise": {
+        "x": 40,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/enterprise.test": {
+        "x": 40,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/invariants.test": {
+        "x": 40,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/lean4-differential.test": {
+        "x": 40,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/ledger": {
+        "x": 40,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/ledger.test": {
+        "x": 40,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/money": {
+        "x": 40,
+        "y": 616,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/persona-features.test": {
+        "x": 40,
+        "y": 712,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/seed": {
+        "x": 40,
+        "y": 808,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/southafricamortgage": {
+        "x": 40,
+        "y": 904,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/southafricamortgage.test": {
+        "x": 40,
+        "y": 1000,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/stokvel": {
+        "x": 40,
+        "y": 1096,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/tax-engine": {
+        "x": 40,
+        "y": 1192,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/tax-engine.test": {
+        "x": 40,
+        "y": 1288,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/utilities": {
+        "x": 40,
+        "y": 1384,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/vault-io": {
+        "x": 40,
+        "y": 1480,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/main": {
+        "x": 40,
+        "y": 1576,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ports/ai-port": {
+        "x": 40,
+        "y": 1672,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer": {
+        "x": 40,
+        "y": 1768,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/analyzer": {
+        "x": 40,
+        "y": 1864,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/annualizedfeereport": {
+        "x": 40,
+        "y": 1960,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/budgetthresholds": {
+        "x": 40,
+        "y": 2056,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/categorizer": {
+        "x": 40,
+        "y": 2152,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/csvexport": {
+        "x": 40,
+        "y": 2248,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/mlcategorizer": {
+        "x": 40,
+        "y": 2344,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/money": {
+        "x": 40,
+        "y": 2440,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/parsers": {
+        "x": 40,
+        "y": 2536,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/ports/ocrport": {
+        "x": 40,
+        "y": 2632,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/sastatementanalyzer.test": {
+        "x": 40,
+        "y": 2728,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/savingsgoal": {
+        "x": 40,
+        "y": 2824,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/seeddata": {
+        "x": 40,
+        "y": 2920,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/spendingvelocity": {
+        "x": 40,
+        "y": 3016,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/transactiontags": {
+        "x": 40,
+        "y": 3112,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/types": {
+        "x": 40,
+        "y": 3208,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/splash": {
+        "x": 40,
+        "y": 3304,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/account-lifecycle": {
+        "x": 320,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "screen:/ui/bond-estimator-card": {
+        "x": 40,
+        "y": 3400,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/calendar-view": {
+        "x": 40,
+        "y": 3496,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/dashboard": {
+        "x": 320,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "screen:/ui/dialogs": {
+        "x": 40,
+        "y": 3592,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/forecast-view": {
+        "x": 40,
+        "y": 3688,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/format": {
+        "x": 40,
+        "y": 3784,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/ledger-view": {
+        "x": 40,
+        "y": 3880,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/settings-view": {
+        "x": 40,
+        "y": 3976,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/statement-analyzer-view": {
+        "x": 40,
+        "y": 4072,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/stokvel-view": {
+        "x": 40,
+        "y": 4168,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/theme": {
+        "x": 40,
+        "y": 4264,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/utilities-view": {
+        "x": 40,
+        "y": 4360,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/polyglotvaultadapters": {
+        "x": 40,
+        "y": 4456,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/polyglotvaultadapters.test": {
+        "x": 40,
+        "y": 4552,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    "erd": {},
+    "runtime": {
+      "screen:/domain/enterprise": {
+        "x": 40,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/enterprise.test": {
+        "x": 40,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/invariants.test": {
+        "x": 40,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/lean4-differential.test": {
+        "x": 40,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/ledger": {
+        "x": 40,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/ledger.test": {
+        "x": 40,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/money": {
+        "x": 40,
+        "y": 616,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/persona-features.test": {
+        "x": 40,
+        "y": 712,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/seed": {
+        "x": 40,
+        "y": 808,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/southafricamortgage": {
+        "x": 40,
+        "y": 904,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/southafricamortgage.test": {
+        "x": 40,
+        "y": 1000,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/stokvel": {
+        "x": 40,
+        "y": 1096,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/tax-engine": {
+        "x": 40,
+        "y": 1192,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/tax-engine.test": {
+        "x": 40,
+        "y": 1288,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/utilities": {
+        "x": 40,
+        "y": 1384,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/domain/vault-io": {
+        "x": 40,
+        "y": 1480,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/main": {
+        "x": 40,
+        "y": 1576,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ports/ai-port": {
+        "x": 40,
+        "y": 1672,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer": {
+        "x": 40,
+        "y": 1768,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/analyzer": {
+        "x": 40,
+        "y": 1864,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/annualizedfeereport": {
+        "x": 40,
+        "y": 1960,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/budgetthresholds": {
+        "x": 40,
+        "y": 2056,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/categorizer": {
+        "x": 40,
+        "y": 2152,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/csvexport": {
+        "x": 40,
+        "y": 2248,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/mlcategorizer": {
+        "x": 40,
+        "y": 2344,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/money": {
+        "x": 40,
+        "y": 2440,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/parsers": {
+        "x": 40,
+        "y": 2536,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/ports/ocrport": {
+        "x": 40,
+        "y": 2632,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/sastatementanalyzer.test": {
+        "x": 40,
+        "y": 2728,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/savingsgoal": {
+        "x": 40,
+        "y": 2824,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/seeddata": {
+        "x": 40,
+        "y": 2920,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/spendingvelocity": {
+        "x": 40,
+        "y": 3016,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/transactiontags": {
+        "x": 40,
+        "y": 3112,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/sastatementanalyzer/types": {
+        "x": 40,
+        "y": 3208,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/splash": {
+        "x": 40,
+        "y": 3304,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/account-lifecycle": {
+        "x": 40,
+        "y": 3400,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/bond-estimator-card": {
+        "x": 40,
+        "y": 3496,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/calendar-view": {
+        "x": 40,
+        "y": 3592,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/dashboard": {
+        "x": 40,
+        "y": 3688,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/dialogs": {
+        "x": 40,
+        "y": 3784,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/forecast-view": {
+        "x": 40,
+        "y": 3880,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/format": {
+        "x": 40,
+        "y": 3976,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/ledger-view": {
+        "x": 40,
+        "y": 4072,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/settings-view": {
+        "x": 40,
+        "y": 4168,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/statement-analyzer-view": {
+        "x": 40,
+        "y": 4264,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/stokvel-view": {
+        "x": 40,
+        "y": 4360,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/theme": {
+        "x": 40,
+        "y": 4456,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/ui/utilities-view": {
+        "x": 40,
+        "y": 4552,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/polyglotvaultadapters": {
+        "x": 40,
+        "y": 4648,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/polyglotvaultadapters.test": {
+        "x": 40,
+        "y": 4744,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    }
+  }
+}
