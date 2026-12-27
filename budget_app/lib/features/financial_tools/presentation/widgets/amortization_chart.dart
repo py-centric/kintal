@@ -35,7 +35,7 @@ class AmortizationChart extends StatelessWidget {
         schedule.first.interestPaid;
 
     return Padding(
-      padding: const EdgeInsets.only(top: 16, right: 16),
+      padding: const EdgeInsetsDirectional.only(top: 16, end: 16),
       child: LineChart(
         LineChartData(
           minX: 0,

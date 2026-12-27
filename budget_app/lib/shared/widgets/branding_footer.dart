@@ -20,11 +20,11 @@ class BrandingFooter extends StatelessWidget {
               constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
               child: Container(
                 alignment: Alignment.center,
-                padding: const EdgeInsets.only(
+                padding: const EdgeInsetsDirectional.only(
                   top: AppSpacing.md,
                   bottom: AppSpacing.sm,
-                  left: AppSpacing.sm,
-                  right: AppSpacing.sm,
+                  start: AppSpacing.sm,
+                  end: AppSpacing.sm,
                 ),
                 child: Text(
                   'Developed by PyCentric',

@@ -112,7 +112,7 @@ class _NavigationDisposableSectionState
                       ),
                       if (isEnded)
                         Padding(
-                          padding: const EdgeInsets.only(left: 4),
+                          padding: const EdgeInsetsDirectional.only(start: 4),
                           child: Text(
                             '(ended)',
                             style: TextStyle(

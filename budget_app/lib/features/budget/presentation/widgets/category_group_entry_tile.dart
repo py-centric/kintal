@@ -78,7 +78,7 @@ class CategoryGroupEntryTile extends StatelessWidget {
                 ),
                 if (item.isPotential)
                   Padding(
-                    padding: const EdgeInsets.only(left: 8.0),
+                    padding: const EdgeInsetsDirectional.only(start: 8.0),
                     child: Text(
                       '(Potential)',
                       style: TextStyle(
@@ -90,7 +90,7 @@ class CategoryGroupEntryTile extends StatelessWidget {
                   ),
                 if (isDisposable)
                   Padding(
-                    padding: const EdgeInsets.only(left: 6),
+                    padding: const EdgeInsetsDirectional.only(start: 6),
                     child: Icon(
                       Icons.all_inbox,
                       size: 14,
@@ -186,7 +186,7 @@ class CategoryGroupEntryTile extends StatelessWidget {
                 ),
                 if (item.isPotential)
                   Padding(
-                    padding: const EdgeInsets.only(left: 8.0),
+                    padding: const EdgeInsetsDirectional.only(start: 8.0),
                     child: Text(
                       '(Potential)',
                       style: TextStyle(
@@ -198,7 +198,7 @@ class CategoryGroupEntryTile extends StatelessWidget {
                   ),
                 if (isDisposable)
                   Padding(
-                    padding: const EdgeInsets.only(left: 6),
+                    padding: const EdgeInsetsDirectional.only(start: 6),
                     child: Icon(
                       Icons.all_inbox,
                       size: 14,

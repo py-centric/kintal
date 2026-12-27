@@ -113,7 +113,7 @@ class CategoryBreakdownBudgetChips extends StatelessWidget {
           final name = budgetName(id);
           final color = budgetColor(id);
           return Padding(
-            padding: const EdgeInsets.only(right: AppSpacing.sm),
+            padding: const EdgeInsetsDirectional.only(end: AppSpacing.sm),
             child: FilterChip(
               avatar: CircleAvatar(backgroundColor: color, radius: 6),
               label: Text(name),

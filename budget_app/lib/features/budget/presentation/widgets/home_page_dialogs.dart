@@ -57,9 +57,9 @@ void showHomeTransactionDialog({
       return StatefulBuilder(
         builder: (ctx, setSheetState) => SafeArea(
           child: Padding(
-            padding: EdgeInsets.only(
-              left: AppSpacing.md,
-              right: AppSpacing.md,
+            padding: EdgeInsetsDirectional.only(
+              start: AppSpacing.md,
+              end: AppSpacing.md,
               top: AppSpacing.sm,
               bottom: MediaQuery.viewInsetsOf(ctx).bottom + AppSpacing.md,
             ),
@@ -102,7 +102,7 @@ void showHomeTransactionDialog({
                               children: [
                                 if (b.type == BudgetType.disposable)
                                   Padding(
-                                    padding: const EdgeInsets.only(right: 6),
+                                    padding: const EdgeInsetsDirectional.only(end: 6),
                                     child: Icon(
                                       Icons.all_inbox,
                                       size: 16,

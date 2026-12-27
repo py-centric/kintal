@@ -250,7 +250,7 @@ class AccountsPage extends StatelessWidget {
       background: Container(
         color: theme.colorScheme.error,
         alignment: Alignment.centerRight,
-        padding: const EdgeInsets.only(right: AppSpacing.md),
+        padding: const EdgeInsetsDirectional.only(end: AppSpacing.md),
         child: Icon(Icons.delete, color: theme.colorScheme.onError),
       ),
       confirmDismiss: (direction) => _confirmDelete(context, account),

@@ -12,7 +12,11 @@ class AppLocalizations {
   static const LocalizationsDelegate<AppLocalizations> delegate =
       _AppLocalizationsDelegate();
 
-  static const List<Locale> supportedLocales = [Locale('en'), Locale('es')];
+  static const List<Locale> supportedLocales = [
+    Locale('en'),
+    Locale('es'),
+    Locale('ve'),
+  ];
 
   static const Map<String, Map<String, String>> _localizedValues = {
     'en': {
@@ -137,6 +141,67 @@ class AppLocalizations {
       'invoice_pipeline': 'Flujo de Facturas',
       'language': 'Idioma',
     },
+    've': {
+      'app_title': 'Budget App',
+      'home': 'Hayani',
+      'transactions': 'Zwitengo',
+      'budgets': 'Mugaganyo wa Masheleni',
+      'reports': 'Mivhigo',
+      'settings': 'Nzudzanyo',
+      'add': 'Engedza',
+      'edit': 'Lulamisani',
+      'delete': 'Thuthani',
+      'cancel': 'Fhelisa',
+      'done': 'Zwo fhela',
+      'save': 'Vhulunga',
+      'confirm': 'Khwaithisa',
+      'amount': 'Tshikhelo',
+      'description': 'Thalutshedzo',
+      'date': 'Duvha',
+      'category': 'Tshigwada',
+      'account': 'Akhauthu',
+      'total': 'Thanganyo',
+      'balance': 'Masheleni o salaho',
+      'income': 'Mbuyelo',
+      'expense': 'Tshinyalelo',
+      'transfer': 'Pfuriso',
+      'no_data': 'A hu na data i re hone',
+      'loading': 'I khou dzhenisa...',
+      'error': 'Ho bvelela vhukhakhi',
+      'retry': 'Edzani hafhu',
+      'search': 'Todani',
+      'filter': 'Sefani',
+      'sort': 'Vhekanyani',
+      'all': 'Zwoṱhe',
+      'none': 'A hu na',
+      'credit_cards': 'Dzigarata dza Tshikhonodo',
+      'investments': 'Dziinvestimente',
+      'savings': 'Mavhulungelo',
+      'debts': 'Zwikolodo',
+      'net_worth': 'Ndaka ya Vhukuma',
+      'recent_transactions': 'Zwitengo zwa Zwino',
+      'budget_overview': 'Kuvhonele kwa Mugaganyo',
+      'upcoming_bills': 'Bili dzi daho',
+      'spending_chart': 'Tshati ya Tshinyalelo',
+      'savings_goals': 'Zwigwada zwa Mavhulungelo',
+      'dashboard_settings': 'Nzudzanyo ya Dashibodo',
+      'split_bill': 'Kovhanya Bili',
+      'tax_estimation': 'Mbalelo ya Muthelo',
+      'achievements': 'Zwo swikelwaho',
+      'streak': 'Mutevhe',
+      'cash_flow_forecast': 'Thalutshedzo ya Masheleni a daho',
+      'budget_alerts': 'Zwikovhi zwa Mugaganyo',
+      'milestones': 'Zwidzhadzhisi zwa Mugaganyo',
+      'recurring_bills': 'Bili dzi dovhololwaho',
+      'category_learning': 'U guda Zwigwada',
+      'physical_assets': 'Ndaka i vhonalaho',
+      'dividends': 'Dzidividende',
+      'portfolio_rebalancer': 'U linganyisa Phothifolio',
+      'payroll': 'Mbadelo ya Vhashumi',
+      'inventory_catalog': 'Mutevhe wa Thundu',
+      'invoice_pipeline': 'Mutevhe wa Dzinivoisi',
+      'language': 'Luambo',
+    },
   };
 
   String translate(String key) {
@@ -152,7 +217,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) {
-    return ['en', 'es'].contains(locale.languageCode);
+    return ['en', 'es', 've'].contains(locale.languageCode);
   }
 
   @override

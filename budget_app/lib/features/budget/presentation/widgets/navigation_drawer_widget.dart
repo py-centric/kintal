@@ -628,13 +628,13 @@ class _NavigationDrawerWidgetState extends State<NavigationDrawerWidget> {
                           background: Container(
                             color: cs.primary,
                             alignment: Alignment.centerLeft,
-                            padding: const EdgeInsets.only(left: 20),
+                            padding: const EdgeInsetsDirectional.only(start: 20),
                             child: Icon(Icons.copy, color: cs.onPrimary),
                           ),
                           secondaryBackground: Container(
                             color: cs.error,
                             alignment: Alignment.centerRight,
-                            padding: const EdgeInsets.only(right: 20),
+                            padding: const EdgeInsetsDirectional.only(end: 20),
                             child: Icon(Icons.delete, color: cs.onError),
                           ),
                           confirmDismiss: (direction) async {

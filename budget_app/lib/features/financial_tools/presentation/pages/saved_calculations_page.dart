@@ -58,7 +58,7 @@ class _SavedCalculationsPageState extends State<SavedCalculationsPage> {
                 background: Container(
                   color: Colors.red,
                   alignment: Alignment.centerRight,
-                  padding: const EdgeInsets.only(right: 20),
+                  padding: const EdgeInsetsDirectional.only(end: 20),
                   child: const Icon(Icons.delete, color: Colors.white),
                 ),
                 onDismissed: (_) {

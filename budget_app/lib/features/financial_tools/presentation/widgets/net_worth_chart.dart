@@ -74,7 +74,7 @@ class NetWorthChart extends StatelessWidget {
             SizedBox(
               height: 220,
               child: Padding(
-                padding: const EdgeInsets.only(right: 16, left: 4),
+                padding: const EdgeInsetsDirectional.only(end: 16, start: 4),
                 child: LineChart(
                   LineChartData(
                     minX: 0,

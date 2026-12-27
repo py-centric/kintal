@@ -102,7 +102,7 @@ class BudgetApp extends StatelessWidget {
                 DefaultCupertinoLocalizations.delegate,
                 DefaultMaterialLocalizations.delegate,
               ],
-              supportedLocales: const [Locale('en')],
+              supportedLocales: AppLocalizations.supportedLocales,
               theme: AppTheme.lightTheme(seedColor, domainColors),
               darkTheme:
                   darkTheme ?? AppTheme.darkTheme(seedColor, domainColors),

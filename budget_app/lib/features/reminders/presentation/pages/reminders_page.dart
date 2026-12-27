@@ -257,7 +257,7 @@ class _ReminderCard extends StatelessWidget {
           borderRadius: BorderRadius.circular(12),
         ),
         alignment: Alignment.centerRight,
-        padding: const EdgeInsets.only(right: 20),
+        padding: const EdgeInsetsDirectional.only(end: 20),
         child: const Row(
           mainAxisSize: MainAxisSize.min,
           children: [

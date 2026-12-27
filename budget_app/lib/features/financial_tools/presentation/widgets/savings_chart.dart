@@ -31,7 +31,7 @@ class SavingsChart extends StatelessWidget {
     final maxVal = schedule.last.remainingBalance;
 
     return Padding(
-      padding: const EdgeInsets.only(top: 16, right: 16),
+      padding: const EdgeInsetsDirectional.only(top: 16, end: 16),
       child: LineChart(
         LineChartData(
           minX: 0,
