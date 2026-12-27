@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-accent="slate">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Budget App | Offline-First Envelope Budgeting &amp; Runway Platform</title>
+  <meta name="description" content="Offline-first personal and business financial management platform with SQLite ledger, multi-currency planning, invoicing, and integer ZAR-cent runway calculators.">
+  <meta property="og:title" content="Budget App | Offline Personal &amp; Business Budgeting">
+  <meta property="og:description" content="Clean Architecture Flutter, Tauri v2, and web budgeting suite with SQLite integer-cent accounting and zero cloud telemetry.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pycentric.co.za/apps/budget-app/">
+  <link rel="canonical" href="https://pycentric.co.za/apps/budget-app/">
+  <link rel="stylesheet" href="css/landing.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Budget App",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Android, iOS, Linux, Windows, macOS, Web",
+        "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "ZAR"
+        },
+        "description": "Offline-first personal and business financial management platform with decomposed SQLite DAOs, multi-currency planning, invoicing, and emergency runway calculators."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does Budget App store my financial ledger?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All records live strictly on your local device in SQLite (schema v30) using integer ZAR cents with zero cloud telemetry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which editions are built from the same codebase?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Personal, Business, and Combined editions are switched cleanly via hydrated feature flags."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What license applies to Budget App?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Root LICENSE and README release Budget App under AGPL-3.0-only, with dual-licensed commercial options recorded in pc.toml."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#main-content">
+        <span class="brand-mark" aria-hidden="true">BA</span>
+        <span>Budget App</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#demo">Runway</a>
+        <a href="#features">Features</a>
+        <a href="#access">Access</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-controls">
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="false" data-tooltip="Switch between Light and Dark theme">Dark</button>
+        <button id="calm-toggle" class="ctrl-btn" type="button" aria-pressed="false" data-tooltip="Reduce motion, shadows, and transitions">Calm</button>
+        <select id="accent-select" class="ctrl-select" aria-label="Accent color" data-tooltip="Choose neutral accent palette">
+          <option value="slate">Slate</option>
+          <option value="stone">Stone</option>
+          <option value="indigo">Indigo</option>
+          <option value="forest">Forest</option>
+        </select>
+        <a class="btn btn-primary" href="#demo">Plan budget</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">AGPL-3.0-only &middot; Dual-Licensed Offline Suite</span>
+          <h1>Budget envelopes, invoices, and cashflow runway offline.</h1>
+          <p class="lead">Engineered with Flutter, Tauri v2, and a sovereign web SPA over SQLite schema v30, Budget App tracks personal and business finances in integer ZAR cents with zero cloud telemetry.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#demo">Open Runway Calculator</a>
+            <a class="btn" href="#access">Editions &amp; Licensing</a>
+          </div>
+          <div class="fact-strip" aria-label="Key product facts">
+            <div class="fact-item"><strong>1 270+ tests</strong><span>Flutter + DAO suites</span></div>
+            <div class="fact-item"><strong>20 currencies</strong><span>Offline FX rates</span></div>
+            <div class="fact-item"><strong>3 editions</strong><span>Personal, Biz, Both</span></div>
+            <div class="fact-item"><strong>100% local</strong><span>SQLite v30 cents</span></div>
+          </div>
+        </div>
+
+        <aside class="hero-card panel" aria-label="Quick emergency runway pulse">
+          <div class="panel-head">
+            <h2 class="panel-title">Emergency Runway Pulse</h2>
+            <span id="hero-badge" class="badge badge-warn">Building</span>
+          </div>
+          <div class="field">
+            <label for="hero-cash">Liquid reserve (ZAR)</label>
+            <input id="hero-cash" type="number" min="0" max="5000000" step="5000" value="95000">
+          </div>
+          <div class="field">
+            <label for="hero-burn">Essential spend / mo (ZAR)</label>
+            <input id="hero-burn" type="number" min="1000" max="500000" step="1000" value="22000">
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi-box"><span>Runway</span><strong id="hero-months">4.3 mo</strong></div>
+            <div class="kpi-box"><span>6-Mo Target</span><strong id="hero-t6">R132 000</strong></div>
+            <div class="kpi-box"><span>Gap to 6 Mo</span><strong id="hero-gap">R37 000</strong></div>
+          </div>
+          <progress id="hero-bar" class="meter-bar" max="12" value="4.3" aria-label="Runway months toward 12-month target"></progress>
+          <p class="tier-meta">Goal benchmarks follow the 3, 6, and 12-month EmergencyFundDao model.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="demo" class="section deferred-section reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Envelope Budgeting &amp; Cashflow Runway ZAR Calculator</h2>
+          <p>Allocate monthly net income across envelopes using exact integer-cent ZAR arithmetic and inspect savings rate and 3/6/12-month cushions.</p>
+        </div>
+        <div class="workbench-grid">
+          <div class="panel wb-controls">
+            <div class="form-2col">
+              <div class="field">
+                <label for="wb-income">Net income / mo (ZAR)</label>
+                <input id="wb-income" type="number" min="0" max="1000000" step="500" value="38000">
+              </div>
+              <div class="field">
+                <label for="wb-reserve">Reserve balance (ZAR)</label>
+                <input id="wb-reserve" type="number" min="0" max="5000000" step="5000" value="95000">
+              </div>
+              <div class="field">
+                <label for="env-housing">Housing (ZAR)</label>
+                <input id="env-housing" type="number" min="0" step="250" value="11500">
+              </div>
+              <div class="field">
+                <label for="env-food">Food &amp; groceries (ZAR)</label>
+                <input id="env-food" type="number" min="0" step="250" value="5200">
+              </div>
+              <div class="field">
+                <label for="env-transport">Transport (ZAR)</label>
+                <input id="env-transport" type="number" min="0" step="250" value="3400">
+              </div>
+              <div class="field">
+                <label for="env-utils">Utilities &amp; data (ZAR)</label>
+                <input id="env-utils" type="number" min="0" step="250" value="2600">
+              </div>
+              <div class="field">
+                <label for="env-debt">Debt &amp; loans (ZAR)</label>
+                <input id="env-debt" type="number" min="0" step="250" value="4100">
+              </div>
+              <div class="field">
+                <label for="env-savings">Savings / reserve (ZAR)</label>
+                <input id="env-savings" type="number" min="0" step="250" value="6000">
+              </div>
+            </div>
+          </div>
+
+          <div class="panel wb-output" aria-live="polite">
+            <div class="panel-head">
+              <h3 class="panel-title">Envelope &amp; Runway Summary</h3>
+              <span id="wb-status" class="badge badge-ok">Surplus</span>
+            </div>
+            <div class="kpi-grid">
+              <div class="kpi-box"><span>Unallocated</span><strong id="wb-left">R5 200</strong></div>
+              <div class="kpi-box"><span>Savings Rate</span><strong id="wb-rate">15.8%</strong></div>
+              <div class="kpi-box"><span>Runway</span><strong id="wb-runway">3.5 mo</strong></div>
+            </div>
+            <div id="wb-envelopes" class="env-list"></div>
+            <p id="wb-targets" class="tier-meta"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section deferred-section reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Decomposed Clean Architecture for real money workflows</h2>
+          <p>Shared integer-cent domain logic powers Flutter mobile/desktop, Tauri v2, and the offline web SPA.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>9 Modular SQLite DAOs</h3>
+            <p>AccountDao, BudgetDao, CategoryDao, EmergencyFundDao, InvoiceDao, LoanDao, and TransactionDao isolate queries cleanly.</p>
+          </article>
+          <article class="card">
+            <h3>3/6/12-Month Projections</h3>
+            <p>Forecast recurring income and bills across quarters and full years alongside debt payoff avalanche and snowball tools.</p>
+          </article>
+          <article class="card">
+            <h3>Business Tools &amp; Invoicing</h3>
+            <p>Generate itemized PDF invoices with tax rules and discounts while tracking client profiles and vendor payables offline.</p>
+          </article>
+          <article class="card">
+            <h3>20 Global Currencies</h3>
+            <p>Duplicate budgets for travel and convert categories using custom offline exchange rates with zero external FX APIs.</p>
+          </article>
+          <article class="card">
+            <h3>Biometric Lock &amp; Backups</h3>
+            <p>Hardware-backed secure storage, PIN/biometric unlock, and encrypted SQLite backups keep records under your custody.</p>
+          </article>
+          <article class="card">
+            <h3>WCAG High-Contrast UI</h3>
+            <p>Ships Light, Dark, System, and High-Contrast themes plus CSV, Excel (XLSX), and PDF statement exports.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="access" class="section deferred-section reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>AGPL-3.0-only Open Source &amp; Dual-Licensed Options</h2>
+          <p>Run all three editions free under AGPL-3.0-only, or license private commercial redistribution directly from PyCentric.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="badge badge-ok">AGPL-3.0-only</span>
+            <h3>Personal, Business &amp; Combined</h3>
+            <div class="tier-price">R0</div>
+            <div class="tier-meta">0 ZAR cents &middot; Full Flutter + Web + Tauri</div>
+            <ul class="tier-list">
+              <li>All 3 editions via feature flags</li>
+              <li>1 270+ automated unit &amp; widget tests</li>
+              <li>Sphinx documentation portal included</li>
+            </ul>
+            <a class="btn btn-primary" href="https://github.com/py-centric/budget_app">View on GitHub</a>
+          </article>
+          <article class="card">
+            <span class="badge">Dual License</span>
+            <h3>Commercial Redistribution</h3>
+            <div class="tier-price">R6 500</div>
+            <div class="tier-meta">650 000 ZAR cents (once-off commercial option)</div>
+            <ul class="tier-list">
+              <li>Closed-source distribution rights</li>
+              <li>Custom branding &amp; feature flag profile</li>
+              <li>Contractual IP clearance by PyCentric</li>
+            </ul>
+            <a class="btn" href="https://pycentric.co.za">Contact PyCentric</a>
+          </article>
+          <article class="card">
+            <span class="badge">Support SLA</span>
+            <h3>Team Rollout &amp; Training</h3>
+            <div class="tier-price">R1 850/mo</div>
+            <div class="tier-meta">185 000 ZAR cents/mo (optional SLA)</div>
+            <ul class="tier-list">
+              <li>Priority release builds (Linux, APK, Web)</li>
+              <li>Invoice template &amp; backup SOP setup</li>
+              <li>Direct support channel</li>
+            </ul>
+            <a class="btn" href="https://pycentric.co.za">Request SLA</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq-section deferred-section reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+          <p>Offline storage, licensing terms, and edition differences.</p>
+        </div>
+        <details>
+          <summary>Does Budget App connect to bank credentials or open banking APIs?</summary>
+          <div class="faq-body">No. Budget App is strictly offline-first with local SQLite storage. Your financial records stay on your own device unless you explicitly export or back them up.</div>
+        </details>
+        <details>
+          <summary>How is Budget App licensed?</summary>
+          <div class="faq-body">The repository LICENSE and README specify AGPL-3.0-only, while pc.toml records dual-licensed posture so organizations needing closed-source redistribution can request a commercial license from PyCentric.</div>
+        </details>
+        <details>
+          <summary>Why use integer ZAR cents instead of decimals?</summary>
+          <div class="faq-body">Integer minor units eliminate floating-point rounding drift across recurring budgets, loans, invoices, and multi-month cashflow projections.</div>
+        </details>
+        <details>
+          <summary>Does this page save my income or expenses anywhere?</summary>
+          <div class="faq-body">No. All envelope math runs in your browser memory and resets on reload.</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section deferred-section">
+      <div class="container">
+        <div class="closing-band">
+          <div>
+            <h2>Take control of cashflow runway without cloud lock-in</h2>
+            <p>Test your monthly envelopes above or clone Budget App to build Personal, Business, or Combined editions locally.</p>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#demo">Open Calculator</a>
+            <a class="btn" href="https://github.com/py-centric/budget_app">GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>Budget App &middot; AGPL-3.0-only (dual-licensed option) &middot; POPIA note: strictly offline; zero financial data transmitted.</div>
+      <div class="footer-links">
+        <a href="https://pycentric.co.za">Built by PyCentric</a>
+        <a href="#access">Access</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="js/landing.js"></script>
+</body>
+</html>

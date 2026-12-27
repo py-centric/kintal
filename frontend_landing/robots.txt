@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pycentric.co.za/apps/budget-app/sitemap.xml
