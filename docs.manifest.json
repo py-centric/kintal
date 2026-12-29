@@ -11,7 +11,8 @@
     "license": "AGPL-3.0-only",
     "sensitivity": "public",
     "description": "License: GNU Affero General Public License v3.0 (AGPL-3.0)",
-    "repository": "https://github.com/py-centric/kintal"
+    "repository": "https://github.com/py-centric/kintal",
+    "gaStatus": "GA Ready - POPIA Gated"
   },
   "entrypoints": {
     "overview": "README.md",
@@ -44,6 +45,7 @@
     "cyclonedx": "sbom.cdx.json",
     "spdx": "sbom.spdx.json",
     "markdown": "docs/SBOM.md",
+    "generatedAt": "2026-12-29T00:08:53Z",
     "packageCount": 1281,
     "cveScanStatus": "offline-scanned",
     "scanners": "trivy+syft"

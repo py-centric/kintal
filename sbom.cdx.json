@@ -3,7 +3,7 @@
   "specVersion": "1.5",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-25T17:53:18Z",
+    "timestamp": "2026-12-29T00:08:53Z",
     "tools": [
       {
         "vendor": "Aqua Security",
@@ -44,21 +44,7 @@
   "components": [
     {
       "type": "application",
-      "bom-ref": "5dc97371-7545-46be-8caf-778558f7b28e",
-      "name": "src-tauri/Cargo.lock",
-      "version": "0.0.0",
-      "purl": "pkg:other/src-tauri/Cargo.lock@0.0.0",
-      "scope": "optional",
-      "properties": [
-        {
-          "name": "pycentric:source",
-          "value": "trivy"
-        }
-      ]
-    },
-    {
-      "type": "application",
-      "bom-ref": "b2243e3e-4246-4221-a58e-7df8348c4ebc",
+      "bom-ref": "068a1cfd-15f8-45c1-ab82-17e6a638311b",
       "name": "tmp/bun.lock",
       "version": "0.0.0",
       "purl": "pkg:other/tmp/bun.lock@0.0.0",
@@ -72,10 +58,10 @@
     },
     {
       "type": "application",
-      "bom-ref": "b8842634-2f90-4a38-ae54-4bd394eb0230",
-      "name": "submodules/WebCrawler/uv.lock",
+      "bom-ref": "297103b9-4697-4b58-986c-b7c39139f6d9",
+      "name": "budget_app/macos/Podfile.lock",
       "version": "0.0.0",
-      "purl": "pkg:other/submodules/WebCrawler/uv.lock@0.0.0",
+      "purl": "pkg:other/budget_app/macos/Podfile.lock@0.0.0",
       "scope": "optional",
       "properties": [
         {
@@ -86,7 +72,7 @@
     },
     {
       "type": "application",
-      "bom-ref": "e284921e-fbe9-44b3-8f26-b1b5c44c7773",
+      "bom-ref": "6d3cddb3-4e53-4591-b8e5-e58d2c759360",
       "name": "budget_app/pubspec.lock",
       "version": "0.0.0",
       "purl": "pkg:other/budget_app/pubspec.lock@0.0.0",
@@ -100,10 +86,24 @@
     },
     {
       "type": "application",
-      "bom-ref": "f9ae6b8a-1b1f-49f1-9dcb-c84f10557d89",
-      "name": "budget_app/macos/Podfile.lock",
+      "bom-ref": "c192d65a-4c51-4ab6-95e3-b4a3fe4e15d9",
+      "name": "submodules/WebCrawler/uv.lock",
       "version": "0.0.0",
-      "purl": "pkg:other/budget_app/macos/Podfile.lock@0.0.0",
+      "purl": "pkg:other/submodules/WebCrawler/uv.lock@0.0.0",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "pycentric:source",
+          "value": "trivy"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "df347bf2-489c-4658-bd48-470af317edef",
+      "name": "src-tauri/Cargo.lock",
+      "version": "0.0.0",
+      "purl": "pkg:other/src-tauri/Cargo.lock@0.0.0",
       "scope": "optional",
       "properties": [
         {
@@ -3758,7 +3758,7 @@
       "name": "serde",
       "version": "1.0.229",
       "purl": "pkg:cargo/serde@1.0.229",
-      "scope": "optional",
+      "scope": "required",
       "properties": [
         {
           "name": "pycentric:source",
@@ -3814,7 +3814,7 @@
       "name": "serde_json",
       "version": "1.0.157",
       "purl": "pkg:cargo/serde_json@1.0.157",
-      "scope": "optional",
+      "scope": "required",
       "properties": [
         {
           "name": "pycentric:source",
@@ -4276,7 +4276,7 @@
       "name": "tauri-build",
       "version": "2.8.0",
       "purl": "pkg:cargo/tauri-build@2.8.0",
-      "scope": "optional",
+      "scope": "required",
       "properties": [
         {
           "name": "pycentric:source",
@@ -4374,7 +4374,7 @@
       "name": "tauri",
       "version": "2.13.0",
       "purl": "pkg:cargo/tauri@2.13.0",
-      "scope": "optional",
+      "scope": "required",
       "properties": [
         {
           "name": "pycentric:source",
@@ -17979,23 +17979,7 @@
   ],
   "dependencies": [
     {
-      "ref": "5dc97371-7545-46be-8caf-778558f7b28e",
-      "dependsOn": [
-        "pkg:cargo/budget-app@1.0.0"
-      ]
-    },
-    {
-      "ref": "8c740f23-1901-4045-93cb-e5f10aa8944b",
-      "dependsOn": [
-        "5dc97371-7545-46be-8caf-778558f7b28e",
-        "b2243e3e-4246-4221-a58e-7df8348c4ebc",
-        "b8842634-2f90-4a38-ae54-4bd394eb0230",
-        "e284921e-fbe9-44b3-8f26-b1b5c44c7773",
-        "f9ae6b8a-1b1f-49f1-9dcb-c84f10557d89"
-      ]
-    },
-    {
-      "ref": "b2243e3e-4246-4221-a58e-7df8348c4ebc",
+      "ref": "068a1cfd-15f8-45c1-ab82-17e6a638311b",
       "dependsOn": [
         "pkg:npm/%40google/genai@3.6.1",
         "pkg:npm/%40tailwindcss/vite@4.3.5",
@@ -18021,13 +18005,29 @@
       ]
     },
     {
-      "ref": "b8842634-2f90-4a38-ae54-4bd394eb0230",
+      "ref": "297103b9-4697-4b58-986c-b7c39139f6d9",
       "dependsOn": [
-        "pkg:pypi/web-crawler@0.1.0"
+        "pkg:cocoapods/file_picker@0.0.1",
+        "pkg:cocoapods/flutter_local_notifications@0.0.1",
+        "pkg:cocoapods/flutter_secure_storage_darwin@10.0.0",
+        "pkg:cocoapods/local_auth_darwin@0.0.1",
+        "pkg:cocoapods/printing@1.0.0",
+        "pkg:cocoapods/share_plus@0.0.1",
+        "pkg:cocoapods/sqflite_darwin@0.0.4"
       ]
     },
     {
-      "ref": "e284921e-fbe9-44b3-8f26-b1b5c44c7773",
+      "ref": "2bd073a8-2787-4f07-b24a-23cdcaa23afc",
+      "dependsOn": [
+        "068a1cfd-15f8-45c1-ab82-17e6a638311b",
+        "297103b9-4697-4b58-986c-b7c39139f6d9",
+        "6d3cddb3-4e53-4591-b8e5-e58d2c759360",
+        "c192d65a-4c51-4ab6-95e3-b4a3fe4e15d9",
+        "df347bf2-489c-4658-bd48-470af317edef"
+      ]
+    },
+    {
+      "ref": "6d3cddb3-4e53-4591-b8e5-e58d2c759360",
       "dependsOn": [
         "pkg:pub/_fe_analyzer_shared@111.0.0",
         "pkg:pub/analyzer@14.7.0",
@@ -18180,15 +18180,15 @@
       ]
     },
     {
-      "ref": "f9ae6b8a-1b1f-49f1-9dcb-c84f10557d89",
+      "ref": "c192d65a-4c51-4ab6-95e3-b4a3fe4e15d9",
       "dependsOn": [
-        "pkg:cocoapods/file_picker@0.0.1",
-        "pkg:cocoapods/flutter_local_notifications@0.0.1",
-        "pkg:cocoapods/flutter_secure_storage_darwin@10.0.0",
-        "pkg:cocoapods/local_auth_darwin@0.0.1",
-        "pkg:cocoapods/printing@1.0.0",
-        "pkg:cocoapods/share_plus@0.0.1",
-        "pkg:cocoapods/sqflite_darwin@0.0.4"
+        "pkg:pypi/web-crawler@0.1.0"
+      ]
+    },
+    {
+      "ref": "df347bf2-489c-4658-bd48-470af317edef",
+      "dependsOn": [
+        "pkg:cargo/budget-app@1.0.0"
       ]
     },
     {

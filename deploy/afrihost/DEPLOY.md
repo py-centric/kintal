@@ -1,11 +1,14 @@
-# Afrihost Static Deployment Guide - PyCentric Treasury (budget_app)
+# Afrihost Static Deployment Guide - Kintal (budget_app)
 
-Zero-backend, zero-CDN offline SPA bundle for Afrihost shared hosting ($0 GCP cost).
+Zero-backend, zero-CDN offline SPA bundle for Afrihost shared hosting ($0 GCP cost, ADR-L0-HOST-02).
 
-## Suggested Subdomain and Upload Path
+## Subdomain, WHM Account, and Upload Path
 
-- **Suggested subdomain:** `budget.pycentric.co.za` (alternative: `treasury.pycentric.co.za`)
-- **cPanel document root:** `public_html/budget.pycentric.co.za/` (or the configured subdomain root in cPanel Domains)
+- **Primary subdomain:** `kintal.pycentric.co.za` (rebranded from legacy `budget.pycentric.co.za`)
+- **WHM account:** `pycentric.co.za`
+- **cPanel document root:** `/home/<cpanel_user>/public_html/kintal.pycentric.co.za/` (or the configured subdomain root in cPanel Domains)
+- **Optional legacy redirect:** Configure an HTTP `301` redirect from `budget.pycentric.co.za` to `https://kintal.pycentric.co.za/` in cPanel **Redirects** to preserve old bookmarks.
+- **Artifact:** `kintal-afrihost-static.zip` (+ `.sha256`)
 - **Local bundle directory:** `web/dist-afrihost/` (gitignored; generated on build)
 
 ## Build Steps
@@ -21,10 +24,12 @@ bun run build
 
 ## Upload Steps (cPanel File Manager or SFTP/FTP)
 
-1. Point `budget.pycentric.co.za` to its document root in cPanel and issue the Let's Encrypt AutoSSL certificate.
-2. Enable "Show Hidden Files (dotfiles)" in cPanel File Manager or your FTP/SFTP client so `.htaccess` is not skipped.
-3. Upload the **contents** of `web/dist-afrihost/` (including `.htaccess`, `index.html`, and `assets/`) into `public_html/budget.pycentric.co.za/`.
-4. No PHP version requirement, database, cron job, or environment variables are needed.
+1. Verify archive integrity locally: `sha256sum -c kintal-afrihost-static.zip.sha256`.
+2. Point `kintal.pycentric.co.za` to its document root in cPanel and issue the Let's Encrypt AutoSSL certificate.
+3. Enable "Show Hidden Files (dotfiles)" in cPanel File Manager or your FTP/SFTP client so `.htaccess` is not skipped.
+4. Upload the **contents** of `web/dist-afrihost/` (including `.htaccess`, `index.html`, and `assets/`) into `/home/<cpanel_user>/public_html/kintal.pycentric.co.za/`.
+5. No PHP version requirement, database, cron job, or environment variables are needed.
+6. Optionally add a `301` redirect from `budget.pycentric.co.za` to `https://kintal.pycentric.co.za/`.
 
 If Apache returns HTTP 500 after upload due to restricted `AllowOverride`, comment out `Options -MultiViews` and the `Options -Indexes` block first, then retest.
 
@@ -39,9 +44,9 @@ If Apache returns HTTP 500 after upload due to restricted `AllowOverride`, comme
 ## Post-Deploy Smoke Checks
 
 ```bash
-curl -sI https://budget.pycentric.co.za/ | grep -iE 'HTTP/|content-security-policy|x-content-type-options|x-frame-options|referrer-policy|cache-control'
-curl -sI -H "Accept-Encoding: gzip" https://budget.pycentric.co.za/ | grep -i 'content-encoding'
-curl -sI https://budget.pycentric.co.za/deep/link | head -n 1   # expect HTTP/2 200 (SPA fallback)
+curl -sI https://kintal.pycentric.co.za/ | grep -iE 'HTTP/|content-security-policy|x-content-type-options|x-frame-options|referrer-policy|cache-control'
+curl -sI -H "Accept-Encoding: gzip" https://kintal.pycentric.co.za/ | grep -i 'content-encoding'
+curl -sI https://kintal.pycentric.co.za/deep/link | head -n 1   # expect HTTP/2 200 (SPA fallback)
 ```
 
 In a browser, open DevTools Network tab, reload, and confirm zero external requests and that local BigInt ZAR ledger actions work offline.

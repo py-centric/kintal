@@ -9,7 +9,7 @@
 | Project License | `AGPL-3.0-only` |
 | GA Status | GA Ready - POPIA Gated |
 | Upstream Repository | https://github.com/py-centric/kintal |
-| Generated At | `2026-12-25T17:53:18Z` |
+| Generated At | `2026-12-29T00:08:53Z` |
 | Scanners | `trivy 0.77.0 + syft 1.57.2` (trivy+syft) |
 | CVE Scan Status | `offline-scanned` |
 | Machine-Readable Exports | `sbom.cdx.json` (CycloneDX 1.5 merged), `sbom.spdx.json` (SPDX 2.3) |
@@ -19,12 +19,12 @@
 | Metric | Count |
 | --- | ---: |
 | Total Components | 1281 |
-| Direct Dependencies | 5 |
-| Transitive Dependencies | 1276 |
-| Permissive Licenses | 905 |
+| Direct Dependencies | 9 |
+| Transitive Dependencies | 1272 |
+| Permissive Licenses | 924 |
 | Weak Copyleft Licenses | 10 |
 | Strong Copyleft Licenses | 0 |
-| Unknown / Unasserted Licenses | 366 |
+| Unknown / Unasserted Licenses | 347 |
 
 ## Ecosystem Breakdown
 
@@ -41,6 +41,10 @@
 
 | Name | Version | Ecosystem | Scope | License | Tier | Source |
 | --- | --- | --- | --- | --- | --- | --- |
+| `serde` | `1.0.229` | `cargo` | `direct` | `MIT OR Apache-2.0` | `permissive` | `trivy+syft` |
+| `serde_json` | `1.0.157` | `cargo` | `direct` | `MIT OR Apache-2.0` | `permissive` | `trivy+syft` |
+| `tauri` | `2.13.0` | `cargo` | `direct` | `Apache-2.0 OR MIT` | `permissive` | `trivy+syft` |
+| `tauri-build` | `2.8.0` | `cargo` | `direct` | `Apache-2.0 OR MIT` | `permissive` | `trivy+syft` |
 | `@types/node` | `22.14.0` | `npm` | `direct` | `MIT` | `permissive` | `manifest` |
 | `node` | `22.20.5` | `npm` | `direct` | `NOASSERTION` | `unknown` | `trivy+syft` |
 | `typescript` | `5.8.3` | `npm` | `direct` | `Apache-2.0` | `permissive` | `manifest` |
@@ -157,9 +161,5 @@
 | `gio` | `0.22.11` | `cargo` | `transitive` | `MIT` | `permissive` | `trivy+syft` |
 | `gio-sys` | `0.22.11` | `cargo` | `transitive` | `MIT` | `permissive` | `trivy+syft` |
 | `glib` | `0.22.11` | `cargo` | `transitive` | `MIT` | `permissive` | `trivy+syft` |
-| `glib-macros` | `0.22.11` | `cargo` | `transitive` | `MIT` | `permissive` | `trivy+syft` |
-| `glib-sys` | `0.22.11` | `cargo` | `transitive` | `MIT` | `permissive` | `trivy+syft` |
-| `glob` | `0.3.4` | `cargo` | `transitive` | `MIT OR Apache-2.0` | `permissive` | `trivy+syft` |
-| `gobject-sys` | `0.22.9` | `cargo` | `transitive` | `MIT` | `permissive` | `trivy+syft` |
 
 Showing 120 of 1281 components. See `sbom.cdx.json` and `sbom.spdx.json` for the complete list.
